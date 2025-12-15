@@ -1,0 +1,11 @@
+ROOT_PTH = '/Users/apple/Documents/GP_new_v3'
+DATA_PTH = '/Users/apple/data'
+SEED = 3407
+TRAIN_START = '2017-01-01'
+TRAIN_END = '2022-01-01'
+VAL_START = '2022-02-01'
+VAL_END = '2023-01-01' 
+
+TRAIN_END_IM = '2023-01-01'  #IM的终点不同
+VAL_START_IM = '2023-02-01'
+VAL_END_IM = '2024-01-01'
